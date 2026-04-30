@@ -22,7 +22,7 @@ def calc_median_temperature(num_list):
     orderlist = sorted(num_list)
     l = len(orderlist)
     if l%2 == 0:
-        median = (orderlist[l//2] + orderlist[l//2 +1]) /2
+        median = (orderlist[l//2] + orderlist[l//2 - 1]) /2
     else:
         median = orderlist[l//2]
     print("median =" + str(median))
