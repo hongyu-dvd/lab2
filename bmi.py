@@ -6,11 +6,11 @@ def calculate_bmi(height, weight):
     bmi = weight / (height ** 2)
     print(f"BMI = {bmi:.2f}")
     if bmi < 18.5:
-        print("too skinny")
+        print(-1)
     elif bmi < 25.0:
-        print("normal")
+        print(0)
     else:
-        print("too fat")
+        print(1)
     return bmi
 
 calculate_bmi(weight=57, height=1.73)
